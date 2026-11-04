@@ -50,4 +50,5 @@ I build AI tools, automations and production web apps that turn manual business 
 
 ## 🎓 Certifications
 
+- AWS Academy Graduate – Data Engineering · [Credly](https://www.credly.com/go/QbkQJXWI)
 - AWS Academy Graduate – Cloud Foundations · [Credly](https://www.credly.com/go/y3RAVh6D)
