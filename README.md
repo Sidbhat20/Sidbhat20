@@ -1,8 +1,8 @@
 # Hi, I'm Siddharth Bhat (Sid) 👋
 
-**AI & Data Science · Full-Stack Developer** · MSc Data Science student @ University of Europe for Applied Sciences, Dubai
+**AI Agents · MCP · Data Science · Full-Stack Developer** · MSc Data Science student @ University of Europe for Applied Sciences, Dubai
 
-I build AI tools, LLM pipelines and production web apps that turn manual business workflows into automated systems, and I use machine learning to turn data into decisions.
+I build AI agents, MCP integrations, LLM pipelines and production full-stack automations that turn manual business workflows into automated systems, and I use machine learning to turn data into decisions.
 
 📍 Dubai, UAE · 📧 siddharthbhat20@gmail.com · [LinkedIn](https://www.linkedin.com/in/siddharth-bhat-ba0362377/) · [ORCID](https://orcid.org/0009-0002-5769-7083)
 
@@ -12,31 +12,33 @@ I build AI tools, LLM pipelines and production web apps that turn manual busines
 
 ## 🛠 Tech Stack
 
-**AI & LLMs:** OpenAI API · Anthropic Claude API · LangChain · prompt engineering · AI workflow automation · WhatsApp automation
+**AI & Agents:** AI agents (LLM tool/function calling) · MCP servers · OpenAI API · Anthropic Claude API · LangChain · prompt engineering · AI workflow automation · WhatsApp automation (webhooks)
 **Data Science & ML:** Python · Pandas · NumPy · scikit-learn · TensorFlow · PyTorch · Jupyter · K-means · PCA · model evaluation
 **Data Viz & Analytics:** Matplotlib · Tableau · Power BI · Excel · PostHog
-**Frontend:** React · Next.js · JavaScript · HTML/CSS
-**Backend & Data:** Node.js · REST APIs · SQL · PostgreSQL (Supabase)
-**Cloud:** AWS · Microsoft Azure
+**Frontend:** React · Next.js · TypeScript · JavaScript · HTML/CSS
+**Backend & APIs:** Node.js · REST APIs · Webhooks · SQL · PostgreSQL (Supabase)
+**Cloud & Deploy:** Vercel · AWS (incl. Lambda) · Microsoft Azure
 **Mobile:** Flutter · FlutterFlow · Android Studio
-**Languages & Tools:** Python · JavaScript · Java · C · Git · ClickUp · Slack
+**Languages & Tools:** Python · JavaScript · TypeScript · Java · C · Git · ClickUp · Slack
 
 ---
 
 ## 💼 AI & Full-Stack Developer @ SudoSapient (Jan 2026 – present)
 
-8 production AI tools, automations and websites for 6 clients across logistics, finance, media and architecture, from requirements to deployment on AWS and Azure.
+I own production AI agents, automations and full-stack web apps from requirements through deployment on Vercel, AWS (including Lambda) and Azure.
 
-| Client | What I built | Live |
-|---|---|---|
-| **Shipzy** (Logistics) | LLM-powered WhatsApp assistant that handles bookings and support from customers' free-text messages, plus the company website | [shipzy.in](https://shipzy.in) |
-| **Taamul Credit** (UAE Business Finance) | AI loan ledger with access controls so banks and customers only see their own data, plus an applicant tracking system (ATS) | [taamulcredit.com](https://taamulcredit.com) |
-| **Brandbeat**, Audesy / Fabplay (HT Media) | AI platform that analyses a brand's identity and generates matching royalty-free playlists for retail & hospitality | [brandbeat.audesy.ai](https://brandbeat.audesy.ai) |
-| **Adbeat**, Audesy / Fabplay (HT Media) | LLM pipeline that turns a client brief into research, script, voiceover and a finished audio ad | [adbeat.audesy.ai](https://adbeat.audesy.ai/login) |
-| **Mayaakars** (Architecture & Interiors) | Company website | [mayaakars.com](https://mayaakars.com) |
-| **Be Pawsh** & a media agency | AI-generated brand media and an agency website | n/a |
+| Sector | What I built |
+|---|---|
+| **Logistics** | Webhook-driven, LLM-powered WhatsApp assistant handling customer bookings and support from free-text messages, plus the company website. |
+| **UAE Business Finance** | AI loan ledger and credit-analysis workflows with role-based access controls, plus an applicant tracking system (ATS) for hiring. |
+| **Pharma & Healthcare Insights** | End-to-end AI insights platform taken from proof of concept to hosted MVP, connecting external data sources with Claude-powered analysis workflows. |
+| **Media & Hospitality** | AI platform generating brand-matched royalty-free playlists (including a full v2 / B2B UI rebuild), plus an LLM pipeline turning a brief into research, script, voiceover, and finished audio ad. |
+| **Sports & Club Operations** | Club-management dashboard with a confirmation-gated AI chat assistant that queries club data and executes approved actions. |
+| **Textile Manufacturing** | Operations software prototype and phased rollout specification. |
+| **Architecture, Interiors & Brand Media** | Company websites and AI-generated brand media. |
+| **Internal Tools** | AI agents using LLM tool calling for internal project tracking. |
 
-> 🔒 Client source code is private under client confidentiality. Happy to walk through architecture and demos in an interview.
+> 🔒 Client names, impact metrics and source code are private under NDA. Happy to walk through architecture and demos in an interview.
 
 ---
 
@@ -46,7 +48,7 @@ I build AI tools, LLM pipelines and production web apps that turn manual busines
 
 ## 🚀 Products
 
-- **JgSaw**: AI go-to-market (GTM) platform, in active development · [app.jgsaw.ai](https://app.jgsaw.ai/login)
+- **JgSaw**: AI go-to-market (GTM) platform, in active development. Built the MCP server, redesigned the homepage, and designed UI/UX for JgSaw Junior · [app.jgsaw.ai](https://app.jgsaw.ai/login)
 - **TeenFin**: gamified finance app that teaches kids money management (Android)
 - **Influencer Pirates**: AI platform that generates content for creators
 
